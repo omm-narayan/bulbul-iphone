@@ -1,0 +1,5 @@
+// Your Apple team ID (Xcode > Settings > Accounts, or the Team menu under Signing & Capabilities).
+DEVELOPMENT_TEAM =
+
+// Must be unique for each Apple account. The team ID makes it so.
+BULBUL_ID = com.bulbul.app.$(DEVELOPMENT_TEAM)

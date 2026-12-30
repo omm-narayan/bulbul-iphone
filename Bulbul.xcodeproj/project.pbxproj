@@ -1,0 +1,533 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07318883AABA756A56A58F08 /* Dictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8115D072FF2BD1D851644EB9 /* Dictionary.swift */; };
+		3C207204CC9B4F841C3DFD24 /* Typing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941BA7A0696CB61428979F58 /* Typing.swift */; };
+		42F028D51C4FF1EB89686065 /* BulbulKeyboard.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 912735252D5C4FBCB06BC361 /* BulbulKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		43CFF09BA85CEBD06E67806E /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 118A14D5112AFE59227162FF /* App.swift */; };
+		512F3005FC3A8E491D616149 /* Desk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554C946C15752821493F7EA5 /* Desk.swift */; };
+		62F4B5C25F94F0A286D75838 /* KeyboardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC33C7E655D1D5446DABA528 /* KeyboardController.swift */; };
+		6B35707BBEFD90A1FFC74F40 /* emoji.bin in Resources */ = {isa = PBXBuildFile; fileRef = 9A6D9FF8D6A722D64842F978 /* emoji.bin */; };
+		734271DEA1F488D15F65AD94 /* emoji.txt in Resources */ = {isa = PBXBuildFile; fileRef = 357E43B7505070F4DE8C0A64 /* emoji.txt */; };
+		8011692E88DD7D6ADB768EC6 /* Letters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B41A069F7065DAAE7E8586E /* Letters.swift */; };
+		918ED6C232CB1A6F33956D55 /* Emojis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 590D65DDAE6C61F0F4157F1C /* Emojis.swift */; };
+		961E7E34E43458C91FD1B94D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BE3945D32260EAE4AC76CD9A /* PrivacyInfo.xcprivacy */; };
+		9718B3419613205B169D6BAA /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14291C8BB87865167A9A5881 /* Sound.swift */; };
+		9ED91DABA9D2E101209F1CD2 /* Net.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8700FEE2D84CB0BEDF65E4C8 /* Net.swift */; };
+		A24FE20AB9E70CC5A192CDFD /* Typing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941BA7A0696CB61428979F58 /* Typing.swift */; };
+		AD46986C38FDF0656DEA3CAF /* Capture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D1D61FB78B97BFBA3B7CD77 /* Capture.swift */; };
+		B0E4297F67AB75F93AECE25E /* Net.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8700FEE2D84CB0BEDF65E4C8 /* Net.swift */; };
+		CDA42C2DF59A0C71D05FC3E3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 418259CEA72D9BED7925076A /* Assets.xcassets */; };
+		D63D0F089BFBD2DF78428BA8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A3F2A9FA50256C7AB1C94567 /* PrivacyInfo.xcprivacy */; };
+		DAEF920F3F37F78E4ACAE8C2 /* words.txt in Resources */ = {isa = PBXBuildFile; fileRef = 72F246EE10043FB47AC878C3 /* words.txt */; };
+		DEB53FAA0E2E671C1119970E /* SignUp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02D9F09BFCC2248D33EBDEAD /* SignUp.swift */; };
+		E048021EFDC095E41463ABC8 /* Tally.swift in Sources */ = {isa = PBXBuildFile; fileRef = E92C20B6849D7389279E7F23 /* Tally.swift */; };
+		E31945CD16352E45D4258EDC /* Suggest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F64BDDEFAED8972717E858C /* Suggest.swift */; };
+		E8C446A137EC7097B79890FA /* Silk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68E6FBC0ADB8D02AD6025F05 /* Silk.swift */; };
+		F0570300D7F0E22CA88CCA5E /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14291C8BB87865167A9A5881 /* Sound.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BDAF58714F891BC40784142C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAF727FE8EC0F93DDA537BA8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E1CD4C1125411ED0AD57F548;
+			remoteInfo = BulbulKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		127369258D1C713F2D8926FA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				42F028D51C4FF1EB89686065 /* BulbulKeyboard.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02D9F09BFCC2248D33EBDEAD /* SignUp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUp.swift; sourceTree = "<group>"; };
+		118A14D5112AFE59227162FF /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		14291C8BB87865167A9A5881 /* Sound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
+		2D1D61FB78B97BFBA3B7CD77 /* Capture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Capture.swift; sourceTree = "<group>"; };
+		2F64BDDEFAED8972717E858C /* Suggest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Suggest.swift; sourceTree = "<group>"; };
+		357E43B7505070F4DE8C0A64 /* emoji.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = emoji.txt; sourceTree = "<group>"; };
+		418259CEA72D9BED7925076A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		554C946C15752821493F7EA5 /* Desk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Desk.swift; sourceTree = "<group>"; };
+		590D65DDAE6C61F0F4157F1C /* Emojis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Emojis.swift; sourceTree = "<group>"; };
+		68E6FBC0ADB8D02AD6025F05 /* Silk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Silk.swift; sourceTree = "<group>"; };
+		7183F3B36CBB2E1979EE3564 /* Bulbul.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Bulbul.entitlements; sourceTree = "<group>"; };
+		72F246EE10043FB47AC878C3 /* words.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = words.txt; sourceTree = "<group>"; };
+		7B41A069F7065DAAE7E8586E /* Letters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Letters.swift; sourceTree = "<group>"; };
+		8115D072FF2BD1D851644EB9 /* Dictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dictionary.swift; sourceTree = "<group>"; };
+		8700FEE2D84CB0BEDF65E4C8 /* Net.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Net.swift; sourceTree = "<group>"; };
+		912735252D5C4FBCB06BC361 /* BulbulKeyboard.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BulbulKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		941BA7A0696CB61428979F58 /* Typing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typing.swift; sourceTree = "<group>"; };
+		959C75DA0085B562B6AFF267 /* Bulbul.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Bulbul.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9A6D9FF8D6A722D64842F978 /* emoji.bin */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = emoji.bin; sourceTree = "<group>"; };
+		A3F2A9FA50256C7AB1C94567 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		BE3945D32260EAE4AC76CD9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E3C0F524A780A8A5609CADFA /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		E92C20B6849D7389279E7F23 /* Tally.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tally.swift; sourceTree = "<group>"; };
+		FC33C7E655D1D5446DABA528 /* KeyboardController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		02C6CA70F7FC9334A37EB34B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				7183F3B36CBB2E1979EE3564 /* Bulbul.entitlements */,
+				8700FEE2D84CB0BEDF65E4C8 /* Net.swift */,
+				14291C8BB87865167A9A5881 /* Sound.swift */,
+				941BA7A0696CB61428979F58 /* Typing.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		66B545651864B0EB40FBCC38 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				959C75DA0085B562B6AFF267 /* Bulbul.app */,
+				912735252D5C4FBCB06BC361 /* BulbulKeyboard.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		67143E13876B6C8858907369 = {
+			isa = PBXGroup;
+			children = (
+				7B8F5F7BDE503287D767FA22 /* App */,
+				91E99918A3FA0119C9BB19EF /* bulbul-iphone */,
+				A9D99D349FE256B280376CB3 /* Keyboard */,
+				02C6CA70F7FC9334A37EB34B /* Shared */,
+				66B545651864B0EB40FBCC38 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7B8F5F7BDE503287D767FA22 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				118A14D5112AFE59227162FF /* App.swift */,
+				418259CEA72D9BED7925076A /* Assets.xcassets */,
+				8115D072FF2BD1D851644EB9 /* Dictionary.swift */,
+				A3F2A9FA50256C7AB1C94567 /* PrivacyInfo.xcprivacy */,
+				02D9F09BFCC2248D33EBDEAD /* SignUp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		91E99918A3FA0119C9BB19EF /* bulbul-iphone */ = {
+			isa = PBXGroup;
+			children = (
+				E3C0F524A780A8A5609CADFA /* Config.xcconfig */,
+			);
+			name = "bulbul-iphone";
+			path = .;
+			sourceTree = "<group>";
+		};
+		A9D99D349FE256B280376CB3 /* Keyboard */ = {
+			isa = PBXGroup;
+			children = (
+				2D1D61FB78B97BFBA3B7CD77 /* Capture.swift */,
+				554C946C15752821493F7EA5 /* Desk.swift */,
+				9A6D9FF8D6A722D64842F978 /* emoji.bin */,
+				357E43B7505070F4DE8C0A64 /* emoji.txt */,
+				590D65DDAE6C61F0F4157F1C /* Emojis.swift */,
+				FC33C7E655D1D5446DABA528 /* KeyboardController.swift */,
+				7B41A069F7065DAAE7E8586E /* Letters.swift */,
+				BE3945D32260EAE4AC76CD9A /* PrivacyInfo.xcprivacy */,
+				68E6FBC0ADB8D02AD6025F05 /* Silk.swift */,
+				2F64BDDEFAED8972717E858C /* Suggest.swift */,
+				E92C20B6849D7389279E7F23 /* Tally.swift */,
+				72F246EE10043FB47AC878C3 /* words.txt */,
+			);
+			path = Keyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0253612026E5D3918137098A /* Bulbul */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 777BC4610AED58902CB5E477 /* Build configuration list for PBXNativeTarget "Bulbul" */;
+			buildPhases = (
+				88112AC7570218D69C7722BD /* Sources */,
+				2D58F94E71F9B01EDE0D6520 /* Resources */,
+				127369258D1C713F2D8926FA /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DD04EEC1E75257B2A368A7B7 /* PBXTargetDependency */,
+			);
+			name = Bulbul;
+			packageProductDependencies = (
+			);
+			productName = Bulbul;
+			productReference = 959C75DA0085B562B6AFF267 /* Bulbul.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E1CD4C1125411ED0AD57F548 /* BulbulKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BA44B626D74FDA3D1F0068A /* Build configuration list for PBXNativeTarget "BulbulKeyboard" */;
+			buildPhases = (
+				A2089EAEC9C3C7B9468AE3B7 /* Sources */,
+				DE8D4707BC4B2E76593380B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BulbulKeyboard;
+			packageProductDependencies = (
+			);
+			productName = BulbulKeyboard;
+			productReference = 912735252D5C4FBCB06BC361 /* BulbulKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FAF727FE8EC0F93DDA537BA8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0253612026E5D3918137098A = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					E1CD4C1125411ED0AD57F548 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A3482B09F91D0EC1E9518186 /* Build configuration list for PBXProject "Bulbul" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 67143E13876B6C8858907369;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 66B545651864B0EB40FBCC38 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0253612026E5D3918137098A /* Bulbul */,
+				E1CD4C1125411ED0AD57F548 /* BulbulKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2D58F94E71F9B01EDE0D6520 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDA42C2DF59A0C71D05FC3E3 /* Assets.xcassets in Resources */,
+				D63D0F089BFBD2DF78428BA8 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE8D4707BC4B2E76593380B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				961E7E34E43458C91FD1B94D /* PrivacyInfo.xcprivacy in Resources */,
+				6B35707BBEFD90A1FFC74F40 /* emoji.bin in Resources */,
+				734271DEA1F488D15F65AD94 /* emoji.txt in Resources */,
+				DAEF920F3F37F78E4ACAE8C2 /* words.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		88112AC7570218D69C7722BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43CFF09BA85CEBD06E67806E /* App.swift in Sources */,
+				07318883AABA756A56A58F08 /* Dictionary.swift in Sources */,
+				B0E4297F67AB75F93AECE25E /* Net.swift in Sources */,
+				DEB53FAA0E2E671C1119970E /* SignUp.swift in Sources */,
+				F0570300D7F0E22CA88CCA5E /* Sound.swift in Sources */,
+				A24FE20AB9E70CC5A192CDFD /* Typing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2089EAEC9C3C7B9468AE3B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD46986C38FDF0656DEA3CAF /* Capture.swift in Sources */,
+				512F3005FC3A8E491D616149 /* Desk.swift in Sources */,
+				918ED6C232CB1A6F33956D55 /* Emojis.swift in Sources */,
+				62F4B5C25F94F0A286D75838 /* KeyboardController.swift in Sources */,
+				8011692E88DD7D6ADB768EC6 /* Letters.swift in Sources */,
+				9ED91DABA9D2E101209F1CD2 /* Net.swift in Sources */,
+				E8C446A137EC7097B79890FA /* Silk.swift in Sources */,
+				9718B3419613205B169D6BAA /* Sound.swift in Sources */,
+				E31945CD16352E45D4258EDC /* Suggest.swift in Sources */,
+				E048021EFDC095E41463ABC8 /* Tally.swift in Sources */,
+				3C207204CC9B4F841C3DFD24 /* Typing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DD04EEC1E75257B2A368A7B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E1CD4C1125411ED0AD57F548 /* BulbulKeyboard */;
+			targetProxy = BDAF58714F891BC40784142C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9001AE0F24EC7C77E1AFC3AA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E3C0F524A780A8A5609CADFA /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		90D65E724902EEEE83B892F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E3C0F524A780A8A5609CADFA /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AE66263ABE6A1B3202C9996D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Shared/Bulbul.entitlements;
+				INFOPLIST_FILE = Keyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BULBUL_ID).keyboard";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EC2781DCD6FEAB655BDC98EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Shared/Bulbul.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BULBUL_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ED628A7F697077330BC66778 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Shared/Bulbul.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BULBUL_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F9425BCE9FB805FB649ADC1D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Shared/Bulbul.entitlements;
+				INFOPLIST_FILE = Keyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BULBUL_ID).keyboard";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1BA44B626D74FDA3D1F0068A /* Build configuration list for PBXNativeTarget "BulbulKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9425BCE9FB805FB649ADC1D /* Debug */,
+				AE66263ABE6A1B3202C9996D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		777BC4610AED58902CB5E477 /* Build configuration list for PBXNativeTarget "Bulbul" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC2781DCD6FEAB655BDC98EB /* Debug */,
+				ED628A7F697077330BC66778 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A3482B09F91D0EC1E9518186 /* Build configuration list for PBXProject "Bulbul" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9001AE0F24EC7C77E1AFC3AA /* Debug */,
+				90D65E724902EEEE83B892F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FAF727FE8EC0F93DDA537BA8 /* Project object */;
+}

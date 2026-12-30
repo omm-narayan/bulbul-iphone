@@ -1,0 +1,52 @@
+name: Bulbul
+options:
+  deploymentTarget: {iOS: "18.0"}
+configFiles: {Debug: Config.xcconfig, Release: Config.xcconfig}
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Bulbul:
+    type: application
+    platform: iOS
+    sources: [{path: App, excludes: [Info.plist]}, Shared]
+    dependencies: [{target: BulbulKeyboard}]
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Bulbul
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        NSMicrophoneUsageDescription: Bulbul listens after you tap the microphone on its keyboard and turns your speech into text.
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiresFullScreen: true
+    entitlements: &shared
+      path: Shared/Bulbul.entitlements
+      properties:
+        keychain-access-groups: [$(AppIdentifierPrefix)$(BULBUL_ID).shared]
+    settings: {base: {PRODUCT_BUNDLE_IDENTIFIER: $(BULBUL_ID), ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon}}
+  BulbulKeyboard:
+    type: app-extension
+    platform: iOS
+    sources: [{path: Keyboard, excludes: [Info.plist]}, Shared]
+    info:
+      path: Keyboard/Info.plist
+      properties:
+        CFBundleDisplayName: Bulbul
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        NSMicrophoneUsageDescription: Bulbul listens after you tap the microphone on its keyboard and turns your speech into text.
+        CADisableMinimumFrameDurationOnPhone: true
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.keyboard-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).KeyboardController
+          NSExtensionAttributes: {IsASCIICapable: false, PrefersRightToLeft: false, PrimaryLanguage: en-US, RequestsOpenAccess: true}
+    entitlements: *shared
+    settings: {base: {PRODUCT_BUNDLE_IDENTIFIER: $(BULBUL_ID).keyboard}}
