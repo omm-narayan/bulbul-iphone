@@ -6,7 +6,7 @@ struct Spring {
     mutating func go(to t: Double, _ stiff: Double, _ damp: Double, _ dt: Double) { v += (stiff * (t - x) - damp * v) * dt; x += v * dt }
 }
 
-/// The voice bar of the Mac app (Flow in app/mac/Bulbul.swift), in the place of the letters: a seed that opens into
+/// The voice bar, in the place of the letters: a seed that opens into
 /// the ribbon while Bulbul listens, and gathers into a running pulse while it writes.
 final class Silk {
     enum State { case idle, listening, writing }
